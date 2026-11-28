@@ -1,4 +1,4 @@
-```markdown
+
 # PillPal
 
 A low-cost smart pill dispenser for elderly people who take daily medicines.
@@ -137,5 +137,4 @@ Not yet chosen. Until a license is added, the code may not be reused without per
 
 ## Author
 
-_Your name, college and contact details_
-```
+R. Gautham Vignesh
