@@ -1,16 +1,18 @@
-PillPal
+```markdown
+# PillPal
 
 A low-cost smart pill dispenser for elderly people who take daily medicines.
 A caregiver (son, daughter or family member) sets the schedule. The elder presses only **BF** (before food) or **AF** (after food).
 
-Status: Prototype. The software runs in the Wokwi simulator on an ESP32. It is built with real hardware and tested with real tablets.
+**Status:** Prototype. The software runs in the Wokwi simulator on an ESP32. It has not yet been built with real hardware or tested with real tablets.
 
-Not a medical device,PillPal follows a schedule that a caregiver enters from a doctor's prescription. It makes no medical claims, does not recommend medicines or doses, and does not replace a doctor or pharmacist.
+> **Not a medical device.** PillPal follows a schedule that a caregiver enters from a doctor's prescription. It makes no medical claims, does not recommend medicines or doses, and does not replace a doctor or pharmacist.
 
-The problem:
+## The problem
+
 Elderly people with blood pressure, diabetes or heart conditions often forget doses or cannot tell which medicine to take. Some medicines are taken before food, some after food, and some at fixed times of day. Imported dispensers cost Rs 5,000 to 15,000. PillPal aims to be far cheaper.
 
-How it works:
+## How it works
 
 **For the caregiver (set up once, then adjust as needed):**
 - Load each medicine into its own box, as tablets come from the pharmacy.
@@ -70,12 +72,12 @@ How it works:
 
 ## Repository layout
 
-- wokwi/: simulation files (sketch.ino, diagram.json, libraries.txt)
-- firmware/`: hardware firmware (later)
-- cad/: mechanical designs (later)
-- pcb/: circuit board files (later)
-- docs/: specification and notes
-- tests/: test tables and results
+- `wokwi/`: simulation files (`sketch.ino`, `diagram.json`, `libraries.txt`)
+- `firmware/`: hardware firmware (later)
+- `cad/`: mechanical designs (later)
+- `pcb/`: circuit board files (later)
+- `docs/`: specification and notes
+- `tests/`: test tables and results
 
 ## Run the simulation
 
@@ -129,6 +131,11 @@ This is a learning and prototype project. Feedback from caregivers, elders, phar
 
 Please do not upload real patient information, prescriptions, medicine label photos, Wi-Fi passwords or API keys.
 
+## License
+
+Not yet chosen. Until a license is added, the code may not be reused without permission.
+
 ## Author
 
-R. Gautham Vignesh
+_Your name, college and contact details_
+```
